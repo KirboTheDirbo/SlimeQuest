@@ -1,5 +1,5 @@
 // region
-MAX_SPEED = 4;
+MAX_SPEED = 3;
 ySpd = 0;
 acceleration = 5;
 deceleration = 7;
