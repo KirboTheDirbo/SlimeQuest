@@ -1,0 +1,28 @@
+{
+  "FolderOrderSettings":[
+    {"name":"objects","order":1,"path":"folders/objects.yy",},
+    {"name":"entities","order":1,"path":"folders/objects/entities.yy",},
+    {"name":"other","order":2,"path":"folders/objects/other.yy",},
+    {"name":"Rooms","order":3,"path":"folders/Rooms.yy",},
+    {"name":"Non-Levels","order":2,"path":"folders/Rooms/Non-Levels.yy",},
+    {"name":"scripts","order":4,"path":"folders/scripts.yy",},
+    {"name":"sprites","order":2,"path":"folders/sprites.yy",},
+    {"name":"player","order":1,"path":"folders/sprites/player.yy",},
+    {"name":"slime","order":4,"path":"folders/sprites/slime.yy",},
+    {"name":"testing","order":3,"path":"folders/sprites/testing.yy",},
+    {"name":"tileset","order":2,"path":"folders/sprites/tileset.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"curve_slime_jump","order":1,"path":"animcurves/curve_slime_jump/curve_slime_jump.yy",},
+    {"name":"obj_collider_parent","order":1,"path":"objects/obj_collider_parent/obj_collider_parent.yy",},
+    {"name":"obj_slime","order":1,"path":"objects/obj_slime/obj_slime.yy",},
+    {"name":"room_test","order":1,"path":"rooms/room_test/room_test.yy",},
+    {"name":"room_test2","order":2,"path":"rooms/room_test2/room_test2.yy",},
+    {"name":"spr_player_attack","order":2,"path":"sprites/spr_player_attack/spr_player_attack.yy",},
+    {"name":"spr_player_idle","order":1,"path":"sprites/spr_player_idle/spr_player_idle.yy",},
+    {"name":"spr_player_run","order":3,"path":"sprites/spr_player_run/spr_player_run.yy",},
+    {"name":"spr_slime_idle","order":1,"path":"sprites/spr_slime_idle/spr_slime_idle.yy",},
+    {"name":"spr_slime_jumping","order":2,"path":"sprites/spr_slime_jumping/spr_slime_jumping.yy",},
+    {"name":"spr_tiles_plains","order":1,"path":"sprites/spr_tiles_plains/spr_tiles_plains.yy",},
+  ],
+}
