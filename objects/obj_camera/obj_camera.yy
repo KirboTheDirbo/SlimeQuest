@@ -37,5 +37,5 @@
     "path":"sprites/spr_testing/spr_testing.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

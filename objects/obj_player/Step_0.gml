@@ -12,7 +12,6 @@ if (_length != 0) {
 	_ver_input /= _length;
 }
 
-show_debug_message("X Speed: "+string(xSpd)+ ", Y Speed: "+ string(ySpd)+ ", Vector Speed: "+string(sqrt(sqr(xSpd)+sqr(ySpd))));
 
 //x += _hor_input * 4;
 //y += _ver_input * 4;

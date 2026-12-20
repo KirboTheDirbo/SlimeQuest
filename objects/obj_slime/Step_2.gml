@@ -10,15 +10,21 @@ if (accel_time == accel_duration) {
 if (state != ENEMY_STATES.IDLE){
 	var channel = animcurve_get_channel(curve_slime_jump,"curve1");
 	percent += 1/game_get_speed(gamespeed_fps);
-	show_debug_message("FPS = " + string(game_get_speed(gamespeed_fps)));
-	show_debug_message("Percent = " + string(percent));
+	
 	
 	if (percent = 1) percent -= 1;
 	
 	move_speed = animcurve_channel_evaluate(channel,percent);
+	sprite_index = spr_slime_jumping
 	
-	show_debug_message(move_speed);
+	
 }
+
+else {
+	sprite_index = spr_slime_idle
+	move_speed = 0	
+}
+
 
 depth = -bbox_bottom;
 
