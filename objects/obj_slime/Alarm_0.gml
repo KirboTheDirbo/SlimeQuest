@@ -1,6 +1,3 @@
-
-
-
 if (instance_exists(obj_player) and distance_to_object(obj_player) < distance_to_player) {
 	state = ENEMY_STATES.FOLLOW;
 	target_x = obj_player.x;
@@ -27,7 +24,4 @@ switch (state) {
 	
 }
 
-
-show_debug_message("Current State = : "+ string(state))
-show_debug_message("Distance from player: "+ string(distance_to_object(obj_player)))
 

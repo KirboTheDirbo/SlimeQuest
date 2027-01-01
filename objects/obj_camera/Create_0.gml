@@ -1,3 +1,5 @@
+display_reset(0, true);
+
 camWidth = 320;
 camHeight = 180;
 
